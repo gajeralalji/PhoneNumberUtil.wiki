@@ -10,7 +10,7 @@
     public static void main(String[] args){
         String num = "ab12345*&67890";
        
-        System.out.println(PhoneNumberUtil.formateToPhoneNumber(no,"(XXX)-XXX-XXXX",10));
+        System.out.println(PhoneNumberUtil.formateToPhoneNumber(num,"(XXX)-XXX-XXXX",10));
     }
 
 **Output :** (123)-456-7890
